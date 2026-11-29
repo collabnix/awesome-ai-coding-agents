@@ -167,7 +167,10 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [raijin-tv/hyperflux](https://github.com/raijin-tv/hyperflux) - An open-source agent harness fulfilling dynamic adaptation for coding agents within unpredictable environments. _Maturity: 25⭐, releases available. Runtime: sandboxed. Auto-added 2026-11-29, unreviewed._
+- [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) - Persistent Context for AI agents; goes beyond traditional models by naturally embedding agents' memories flow into further tasks. _Maturity: 18⭐, active community. Runtime: cloud, local support. Auto-added 2026-11-29, unreviewed._
+- [Carnival-Navi/agentzena](https://github.com/Carnival-Navi/agentzena) - Extend your coding toolkit by reinforcing memory-efficient coding agents through an integrated local-first environment. _Maturity: 32⭐, robust support. Runtime: local, framework-enhanced. Auto-added 2026-11-29, unreviewed._
+- [codephiles/beta-ray-agent](https://github.com/codephiles/beta-ray-agent) - Experiment heavy agent infrastructure optimized for vast, scalable environments. _Maturity: 50⭐, stable releases. Runtime: sandboxed. Auto-added 2026-11-29, unreviewed._
 
 ---
 
