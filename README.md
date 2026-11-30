@@ -115,6 +115,7 @@ Build your own coding agent, or embed one in your product.
 
 Infrastructure to run coding agents safely - isolated kernels, network policy and credential brokering, so an autonomous agent can't wander off with your secrets.
 
+- [**Soloknuckle**](https://github.com/z99wE/soloknuckle) - Local production-hygiene gate for coding agents: staged-diff secret scanning, destructive-command firewall and test-quality checks. `OSS` `local`
 - [**Docker Sandboxes (sbx)**](https://github.com/ajeetraina/awesome-docker-sbx) - Standalone CLI (`sbx`) that runs Claude Code, Codex, Gemini CLI and others inside isolated microVMs, each with its own kernel, Docker daemon, filesystem and network. See the companion [awesome-docker-sbx](https://github.com/ajeetraina/awesome-docker-sbx) and [awesome-sbx-kits](https://github.com/ajeetraina) lists. `OSS` `local`
 - [**E2B**](https://github.com/e2b-dev/e2b) - Open-source cloud sandboxes (Firecracker microVMs) purpose-built for running AI-generated code and agents. `OSS` `cloud`
 - [**Daytona**](https://github.com/daytonaio/daytona) - Secure, elastic infrastructure for running AI-generated code with sub-second sandbox startup. `OSS` `cloud`
