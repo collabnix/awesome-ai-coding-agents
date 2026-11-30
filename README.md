@@ -85,6 +85,7 @@ Fire-and-forget engineers that pick up a task (often a GitHub issue) and work as
 - [**Sweep**](https://github.com/sweepai/sweep) - Turns GitHub issues into PRs; started as an OSS bot, now also a JetBrains assistant. `cloud`
 - [**Devlo / Codegen**](https://codegen.com) - Cloud SWE agents that act on issues, Slack and Linear and return reviewed PRs. `$` `cloud`
 - [**Tembo (formerly Solver)**](https://www.tembo.io) - Autonomous agent that investigates and fixes issues across a codebase. `$` `cloud`
+- [**Orbi**](https://orbi.build/?ref=dir-collabnix-ai-agents) - Open-source (AGPL-3.0), self-hosted autonomous coding agent: label a GitHub Issue, get an independently reviewed, merged PR and a tagged release. `OSS` `self-hosted`
 
 ## Code Review & PR Agents
 
