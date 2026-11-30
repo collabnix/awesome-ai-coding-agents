@@ -1,0 +1,32 @@
+name: soloknuckle
+slug: soloknuckle
+url: https://github.com/z99wE/soloknuckle
+repository: https://github.com/z99wE/soloknuckle
+
+category: coding-agents
+subcategory: testing-qa
+
+tagline: Local production-hygiene gate that gives coding agents machine-readable verdicts before commit.
+
+description: |
+  Soloknuckle runs the same deterministic checks in the terminal, in CI, in git hooks
+  and through MCP tools. It scans staged diffs for secrets and PII, blocks destructive
+  shell commands, scores test quality with mutation testing, detects flaky tests and
+  keeps an eight-domain project scorecard. Feature flags can be flipped from chat.
+  Core checks need no account, API key or network access. Free and open source (ISC).
+
+features:
+  - Secret and PII diff scanning before commit
+  - Destructive-command firewall with machine-readable reasons
+  - Mutation scoring and flaky-test detection
+  - MCP tools and git hooks from one engine
+
+use_cases:
+  - Gates AI-written changes before they reach a shared branch
+
+license: ISC
+deployment: cli
+tags: [security, testing, hooks, mcp]
+maintainer: z99wE
+added: '2026-11-30'
+verified: '2026-11-30'
