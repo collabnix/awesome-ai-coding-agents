@@ -167,7 +167,12 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability. _Maturity: 29030⭐. Runtime: local. Auto-added 2026-11-30, unreviewed._
+- [signalridge/mare](https://github.com/signalridge/mare) - Hyperextensible AI coding agent harness — Rust core with hot-reloadable Lua 5.5 plugins, TUI, RPC, and ACP. _Maturity: 7⭐. Runtime: local. Auto-added 2026-11-30, unreviewed._
+- [rossocltn/moca](https://github.com/rossocltn/moca) - Run stateful AI coding agents on a dense, warm process-manager runtime — sessions resume exactly where they left off. _Maturity: 13⭐. Runtime: local. Auto-added 2026-11-30, unreviewed._
+- [msk-access/phiward](https://github.com/msk-access/phiward) - Keeps protected data, such as patient data, and credentials out of what an AI coding agent sends to its model provider. _Maturity: 0⭐. Runtime: cloud. Auto-added 2026-11-30, unreviewed._
+- [aurahoot/cmux](https://github.com/aurahoot/cmux) - AI control station and physics back-end AI coding assistant manager. _Maturity: 61692⭐. Runtime: local. Auto-added 2026-11-30, unreviewed._
+
 
 ---
 
