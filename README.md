@@ -167,7 +167,11 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [hediem/HookGuard](https://github.com/hediem/HookGuard) - Sub-50ms local guardrail, Secret DLP, loop detector, and token budget controller for 8 AI coding agents (Claude Code, Cursor, Codex, Antigravity, Gemini CLI, Windsurf, OpenCode, Cline). _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-03, unreviewed._
+- [mdshamimshahnewaz/tsugite](https://github.com/mdshamimshahnewaz/tsugite) - Spec-driven development for AI coding agents. Every file is tied to the story that asked for it, so you can find, change, or remove a feature years later. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-03, unreviewed._
+- [FraOre/doit](https://github.com/FraOre/doit) - A local-first, deterministic CLI orchestrator for autonomous, plan-driven software development across AI coding agents, with persistent sessions, quality gates, bounded review cycles, and intelligent token management. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-03, unreviewed._
+- [meetstream-ai/meetstream-plugin](https://github.com/meetstream-ai/meetstream-plugin) - MeetStream for every AI coding agent: one plugin (skills + hosted MCP) for Claude Code, Codex, Cursor, Copilot, Gemini CLI, Antigravity, OpenCode, Cline, Kiro, Hermes, OpenClaw. _Maturity: 1⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-03, unreviewed._
+- [Wardmast/wardmast](https://github.com/Wardmast/wardmast) - Arbiter — an orchestrator for AI coding agents. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-03, unreviewed._
 
 ---
 
