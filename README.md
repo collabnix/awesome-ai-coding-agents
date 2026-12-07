@@ -167,7 +167,12 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [GuilhermeFelix95/luna-ade](https://github.com/GuilhermeFelix95/luna-ade) - Luna ADE: open-source Agentic Development Environment for local AI coding agents. _Maturity: 0⭐, n/a. Runtime: local_. Auto-added 2026-12-07, unreviewed.
+- [adnan-rabban/sevia](https://github.com/adnan-rabban/sevia) - Modular security skills (web, mobile, desktop) with offline audit-guard and OSV version baselines for AI coding agents. _Maturity: 0⭐, n/a. Runtime: local_. Auto-added 2026-12-07, unreviewed.
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability. _Maturity: 29108⭐, n/a. Runtime: local_. Auto-added 2026-12-07, unreviewed.
+- [OthmanAdi/planning-with-files](https://github.com/OthmanAdi/planning-with-files) - Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents. _Maturity: 28422⭐, n/a. Runtime: local_. Auto-added 2026-12-07, unreviewed.
+- [vivedly-labs/avise](https://github.com/vivedly-labs/avise) - Coordination layer for parallel AI coding agents. Declare scopes before writing; colliding plans are blocked pre-write, not at merge. _Maturity: 2⭐, n/a. Runtime: local, cloud_. Auto-added 2026-12-07, unreviewed.
+- [Dicklesworthstone/mcp_agent_mail_rust](https://github.com/Dicklesworthstone/mcp_agent_mail_rust) - Rust MCP server for coordinating AI coding agents: messaging, inboxes and threads, advisory file locks, a Git-backed archive with SQLite indexing, a TUI, a web UI, and an agent-first robot CLI. _Maturity: 303⭐, n/a. Runtime: local, cloud_. Auto-added 2026-12-07, un...
 
 ---
 
