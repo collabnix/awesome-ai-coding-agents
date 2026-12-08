@@ -167,7 +167,14 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [gspot](https://github.com/stefanionescu/gspot) - Lint AI-generated code and install rules for AI coding agents. _Maturity: 1⭐, n/a. Runtime: local. Auto-added 2026-12-08, unreviewed._
+- [mog](https://github.com/dmotylev/mog) - Markdown pager for AI coding agents in the terminal. _Maturity: 0⭐, n/a. Runtime: local. Auto-added 2026-12-08, unreviewed._
+- [agent-bridge](https://github.com/danswett/agent-bridge) - Standalone app for driving coding agent sessions across machines. _Maturity: 0⭐, n/a. Runtime: local. Auto-added 2026-12-08, unreviewed._
+- [microbrainsforagents](https://github.com/drtikov/microbrainsforagents) - Hypervisor for AI coding agents. _Maturity: 57⭐, n/a. Runtime: cloud. Auto-added 2026-12-08, unreviewed._
+- [kibi](https://github.com/Looted/kibi) - Requirements framework for AI coding agents. _Maturity: 14⭐, n/a. Runtime: local. Auto-added 2026-12-08, unreviewed._
+- [tycho](https://github.com/XaineChaeson/tycho) - Self-hosted orchestration control plane for AI coding agents. _Maturity: 3⭐, n/a. Runtime: local. Auto-added 2026-12-08, unreviewed._
+- [pi](https://github.com/earendil-works/pi) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI. _Maturity: 126246⭐, n/a. Runtime: local. Auto-added 2026-12-08, unreviewed._
+- [cosmew](https://github.com/nguyenhuynhdt37/cosmew) - Coding agent CLI with tools, subagents, and MCP. _Maturity: 1⭐, n/a. Runtime: local. Auto-added 2026-12-08, unreviewed._
 
 ---
 
