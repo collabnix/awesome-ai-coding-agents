@@ -167,7 +167,16 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [zeusgromx/security-25](https://github.com/zeusgromx/security-25) - A 25-point security audit & hardening skill for AI coding agents. Maturity: 0⭐. Runtime: local. Auto-added 2026-12-09, unreviewed.
+- [MrJanHorak/vibe-coding-toolkit](https://github.com/MrJanHorak/vibe-coding-toolkit) - A self-paced guide to building with AI coding agents. Maturity: 0⭐. Runtime: local. Auto-added 2026-12-09, unreviewed.
+- [qubrics/skills](https://github.com/qubrics/skills) - Qubrics skills for AI coding agents. Maturity: 14⭐. Runtime: local. Auto-added 2026-12-09, unreviewed.
+- [Keyrook-com/keyrook-shipgate](https://github.com/Keyrook-com/keyrook-shipgate) - Secret firewall and release gate for AI coding agents. Maturity: 0⭐. Runtime: local. Auto-added 2026-12-09, unreviewed.
+- [nobul-tech/viewsesh](https://github.com/nobul-tech/viewsesh) - Makes AI coding-agent sessions readable in HTML. Maturity: 0⭐. Runtime: local. Auto-added 2026-12-09, unreviewed.
+- [icekinder/keyroute](https://github.com/icekinder/keyroute) - Separates API keys from AI coding agents. Maturity: 0⭐. Runtime: local. Auto-added 2026-12-09, unreviewed.
+- [Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) - Customizes and enhances AI coding agents. Maturity: 9904⭐. Runtime: local. Auto-added 2026-12-09, unreviewed.
+- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) - Open-source AI coding agent for the terminal. Maturity: 31248⭐. Runtime: local. Auto-added 2026-12-09, unreviewed.
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - Ghostty-based terminal for macOS. Maturity: 29129⭐. Runtime: local. Auto-added 2026-12-09, unreviewed.
+- [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui) - Rust desktop app for AI coding agents. Maturity: 589⭐. Runtime: local. Auto-added 2026-12-09, unreviewed.
 
 ---
 
