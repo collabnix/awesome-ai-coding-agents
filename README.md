@@ -50,7 +50,7 @@ Agents that run in your terminal, edit files in place, and execute commands in y
 - [**Crush**](https://github.com/charmbracelet/crush) - Charm's glamorous terminal coding agent; multi-model, MCP-capable, LSP-aware. `OSS` `local`
 - [**Plandex**](https://github.com/plandex-ai/plandex) - Terminal agent built for large, multi-file tasks with a persistent plan and diff-review sandbox before changes land. `OSS` `local`
 - [**Mentat**](https://github.com/AbanteAI/mentat) - CLI assistant that coordinates edits across multiple files and locations from a single prompt. `OSS` `local`
-- [**ucode**](https://github.com/omdixit23/ucode-agent) - Open-source terminal agent that needs no API key or account (or runs on Ollama offline); checks its own work with type checks, related tests and by opening the app it built, with `/undo` that also reverts command side effects. Asks before running commands unless told otherwise. `OSS` `local`
+- [**ucode**](https://github.com/omdixit23/ucode-agent) - Open-source terminal agent that needs no API key or account (or runs on Ollama offline); checks its own work with type checks, related tests and by opening the app it built, with `/undo` that also reverts command side effects. Runs commands directly by default; `/permissions ask` puts each one to you first. `OSS` `local`
 
 ## IDE & Editor Agents
 
