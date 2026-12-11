@@ -167,7 +167,10 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [pi_agent_rust](https://github.com/Dicklesworthstone/pi_agent_rust) - High-performance AI coding agent CLI written in Rust with zero unsafe code. _Maturity: 2074⭐, releases. Runtime: local. Auto-added 2026-12-11, unreviewed._
+- [qwen-code](https://github.com/QwenLM/qwen-code) - An open-source AI coding agent that lives in your terminal. _Maturity: 31280⭐. Runtime: local. Auto-added 2026-12-11, unreviewed._
+- [gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui) - Gentle Shell desktop app: a native Rust + GPUI workspace for AI coding agents, with tiling panes, terminals, Git, generative UI, and an in-app browser. _Maturity: 638⭐. Runtime: local. Auto-added 2026-12-11, unreviewed._
+- [agenthub](https://github.com/Shuxin103/agenthub) - Unified local desktop manager for AI coding agent skills, MCP servers, and global rules (Electron + React + TypeScript). _Maturity: n/a. Runtime: local. Auto-added 2026-12-11, unreviewed._
 
 ---
 
