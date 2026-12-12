@@ -121,6 +121,7 @@ Infrastructure to run coding agents safely - isolated kernels, network policy an
 - [**Modal Sandboxes**](https://modal.com) - Serverless containers for executing untrusted agent code with a Python-first API. `$` `cloud`
 - [**Microsandbox**](https://github.com/microsandbox/microsandbox) - Self-hostable microVM sandboxes for running untrusted AI/user code locally. `OSS` `local`
 - [**Northflank**](https://northflank.com) - Secure, scalable sandboxes and runtime for deploying AI agents and the apps they build. `$` `cloud`
+- [**Diffduel**](https://github.com/demondevx/diffduel) - Zero-dependency local CLI harness that runs Claude Code, Codex, Gemini CLI, and OpenCode in parallel isolated git worktrees using your existing local CLI logins, runs your test suite on each branch, and merges the winner or hybrid file selection. `OSS` `local`
 
 ## Self-Hosted & Open Models
 
