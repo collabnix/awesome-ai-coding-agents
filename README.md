@@ -167,7 +167,14 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [ksysoev/duet.nvim](https://github.com/ksysoev/duet.nvim) - AI coding with Neovim. _Maturity: 2⭐, unreviewed. Auto-added 2026-12-05, unreviewed._
+- [wxtsky/CodeIsland](https://github.com/wxtsky/CodeIsland) - Status tracking for AI tools. _Maturity: 2626⭐, unreviewed. Auto-added 2026-12-05, unreviewed._
+- [KernelGhost-gif/agent-engineering-toolkit](https://github.com/KernelGhost-gif/agent-engineering-toolkit) - Engineering framework for AI coding agents. _Maturity: n/a, unreviewed. Auto-added 2026-12-05, unreviewed._
+- [murongg/cove](https://github.com/murongg/cove) - Workspace for AI coding agents. _Maturity: 77⭐, unreviewed. Auto-added 2026-12-05, unreviewed._
+- [Dicklesworthstone/destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard) - Rust safety hook for coding agents. _Maturity: 6428⭐, unreviewed. Auto-added 2026-12-05, unreviewed._
+- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) - Terminal AI coding agent. _Maturity: 31309⭐, unreviewed. Auto-added 2026-12-05, unreviewed._
+- [radekwojpl2/session-observer](https://github.com/radekwojpl2/session-observer) - Live dashboard for AI agents. _Maturity: 17⭐, unreviewed. Auto-added 2026-12-05, unreviewed._
+- [Harshavardhini255/ai-code-review-agent](https://github.com/Harshavardhini255/ai-code-review-agent) - Code Review CLI. _Maturity: n/a, unreviewed. Auto-added 2026-12-05, unreviewed._
 
 ---
 
