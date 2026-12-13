@@ -167,7 +167,16 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [GitDakky/agent-blackboard](https://github.com/GitDakky/agent-blackboard) - Durable shared Postgres memory for AI coding agents — Docker Compose + MCP in 30 seconds. _Maturity: 1⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-13, unreviewed._  
+- [jacob-huang/agentally](https://github.com/jacob-huang/agentally) - AI coding agents on a keypad with driver for Ulanzi AU05 (Linux, macOS). _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-13, unreviewed._  
+- [nikheal25/flipper-agent-bridge](https://github.com/nikheal25/flipper-agent-bridge) - AI coding agents on a Flipper Zero with its buttons. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-13, unreviewed._  
+- [ScriptedAlchemy/tracedecay](https://github.com/ScriptedAlchemy/tracedecay) - Local semantic code intelligence, and workflow context for AI coding agents. _Maturity: 89⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-13, unreviewed._  
+- [HiQS-Labs/XYZ-forge](https://github.com/HiQS-Labs/XYZ-forge) - Engineering operations system for coordinating AI coding agents. _Maturity: 5⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-13, unreviewed._  
+- [kshyatisekhar-panda/agent-rules-lint](https://github.com/kshyatisekhar-panda/agent-rules-lint) - Linting tool for AI coding agent rule files. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-13, unreviewed._  
+- [Matt-H-CEO/santa-agenthon](https://github.com/Matt-H-CEO/santa-agenthon) - Security tool for copies of secrets left by AI coding agents. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-13, unreviewed._  
+- [zoolok17/agenttalk](https://github.com/zoolok17/agenttalk) - Run a team of AI coding agents on one project. _Maturity: 12⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-13, unreviewed._  
+- [darkroomengineering/programa](https://github.com/darkroomengineering/programa) - MacOS terminal for AI coding agents with notifications. _Maturity: 11⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-13, unreviewed._  
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - Enhanced macOS terminal for AI coding agents with multi-tasking. _Maturity: 29,165⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-13, unreviewed._
 
 ---
 
