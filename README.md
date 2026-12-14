@@ -167,7 +167,15 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [ultimate_bug_scanner](https://github.com/Dicklesworthstone/ultimate_bug_scanner) - Static analysis tool with 1000+ bug patterns embraced in AI coding agent quality guardrails. _Maturity: 319⭐. Runtime: local_. Auto-added 2026-12-14, unreviewed.
+- [factorio-opencode](https://github.com/cfryerdev/factorio-opencode) - Integrate opencode AI coding agent within Factorio's environment. _Maturity: 0⭐. Runtime: sandboxed_. Auto-added 2026-12-14, unreviewed.
+- [tactile-ui](https://github.com/YunhuPark/tactile-ui) - UX & motion harness for AI coding agents with zero-dependency mobile-ready templates. _Maturity: 0⭐. Runtime: local_. Auto-added 2026-12-14, unreviewed.
+- [agent-dev-platform](https://github.com/cesarfranc0/agent-dev-platform) - Developer platform for AI coding agents to transform GitHub issues into PRs. _Maturity: 0⭐. Runtime: cloud_. Auto-added 2026-12-14, unreviewed.
+- [concurext](https://github.com/EricFinland/concurext) - Local shared awareness for parallel AI coding agents, hooks included. _Maturity: 0⭐. Runtime: local_. Auto-added 2026-12-14, unreviewed.
+- [showpiece](https://github.com/sh5623/showpiece) - Transforms a web screen request into reviewed code using AI coding agents. _Maturity: 0⭐. Runtime: local_. Auto-added 2026-12-13, unreviewed.
+- [Trimtab](https://github.com/ThibautChoppy/Trimtab) - Governance engine for AI coding agents: tasks, memory, approvals and checks implemented. _Maturity: 0⭐. Runtime: local_. Auto-added 2026-12-11, unreviewed.
+- [flywheel](https://github.com/suzworx/flywheel) - Factory for AI coding agents with deterministic control and traceable artifacts. _Maturity: 3⭐. Runtime: cloud_. Auto-added 2026-12-13, unreviewed.
+
 
 ---
 
