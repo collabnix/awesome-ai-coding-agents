@@ -167,7 +167,11 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [siapble/skills-bb](https://github.com/siapble/skills-bb) - Agent skills for AI coding agents: route each development task to the right workflow, and check requirements with real evidence before calling it done. _Maturity: 0⭐, releases n/a. Runtime: sandboxed. Auto-added 2026-12-16, unreviewed._
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - Open-source Ghostty-based macOS terminal for AI coding agents with multitasking, organization, and programmability. _Maturity: 29202⭐, releases available. Runtime: local. Auto-added 2026-12-16, unreviewed._
+- [ashlrai/phantom-secrets](https://github.com/ashlrai/phantom-secrets) - Local proxy + MCP to protect API keys from AI coding agents. _Maturity: 20⭐, releases n/a. Runtime: local. Auto-added 2026-12-14, unreviewed._
+- [Nirmitee-tech/tern](https://github.com/Nirmitee-tech/tern) - Lightweight macOS terminal for AI coding agents with a compact memory footprint. _Maturity: 13⭐, releases n/a. Runtime: local. Auto-added 2026-12-15, unreviewed._
+- [Dawn-4ever1/TokenLens](https://github.com/Dawn-4ever1/TokenLens) - Desktop dashboard for token monitoring for AI coding agents. _Maturity: 42⭐, releases available. Runtime: local. Auto-added 2026-12-16, unreviewed._
 
 ---
 
