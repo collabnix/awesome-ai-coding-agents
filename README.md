@@ -167,7 +167,11 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [Masood-zone/HeireisCode](https://github.com/Masood-zone/HeireisCode) - An AI coding agent for your terminal. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-16, unreviewed._
+- [omrlw/open-canvas](https://github.com/omrlw/open-canvas) - A local design canvas for AI coding agents. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-16, unreviewed._
+- [Kevin-Mok/ai-cli-workflow](https://github.com/Kevin-Mok/ai-cli-workflow) - Six AI coding agents. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-16, unreviewed._
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - Open source Ghostty-based macOS terminal. _Maturity: 29211⭐, releases? | yes. Runtime: local. Auto-added 2026-12-16, unreviewed._
+- [Gentleman-Programming/gentle-shell-gpui](https://github.com/Gentleman-Programming/gentle-shell-gpui) - Gentle Shell desktop app. _Maturity: 721⭐, releases? | yes. Runtime: local. Auto-added 2026-12-16, unreviewed._
 
 ---
 
