@@ -121,6 +121,7 @@ Infrastructure to run coding agents safely - isolated kernels, network policy an
 - [**Modal Sandboxes**](https://modal.com) - Serverless containers for executing untrusted agent code with a Python-first API. `$` `cloud`
 - [**Microsandbox**](https://github.com/microsandbox/microsandbox) - Self-hostable microVM sandboxes for running untrusted AI/user code locally. `OSS` `local`
 - [**Northflank**](https://northflank.com) - Secure, scalable sandboxes and runtime for deploying AI agents and the apps they build. `$` `cloud`
+- [**FinShield**](https://github.com/finogeeks/finsafe) - Drop-in, OS-enforced sandboxing for existing AI agents, built around zero trust, zero rewrites and low latency. `local`
 
 ## Self-Hosted & Open Models
 
