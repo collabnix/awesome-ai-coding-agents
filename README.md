@@ -68,6 +68,7 @@ Copilots and agents embedded directly in an editor.
 - [**Trae**](https://www.trae.ai) - ByteDance's AI IDE with a builder agent and multi-model backend. `freemium` `local`
 - [**Tabnine**](https://www.tabnine.com) - Privacy-first completion and chat with an agent mode; supports self-hosting and air-gapped deployment. `$` `freemium` `local`
 - [**Pythagora**](https://github.com/Pythagora-io/gpt-pilot) - (GPT Pilot) builds apps feature-by-feature with a human reviewing each step; also a VS Code extension. `OSS` `local`
+- [**MergeCrew**](https://github.com/uniqueopensource/mergecrew) - VS Code and browser dashboard that queues coding-agent jobs and lets developers review proposed changes using a local runner; hosted provider usage may cost extra. `local`
 
 ## Autonomous & Cloud Agents
 
