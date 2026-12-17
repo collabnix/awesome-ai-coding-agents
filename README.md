@@ -168,7 +168,11 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [coipond/coi](https://github.com/coipond/coi) - A tool that provides each AI coding agent with its own isolated machine with root, Docker, and systemd. _Maturity: 821⭐, releases? | n/a_. Runtime: local. Auto-added 2026-12-17, unreviewed.
+- [jojacobsen/barycenter-ide](https://github.com/jojacobsen/barycenter-ide) - A native macOS mission control for many parallel AI coding agents. _Maturity: 1⭐, releases? | n/a_. Runtime: local. Auto-added 2026-12-17, unreviewed.
+- [chenhg5/cc-connect](https://github.com/chenhg5/cc-connect) - Bridges local AI coding agents to messaging platforms like Slack, Discord, etc. _Maturity: 16677⭐, releases? | n/a_. Runtime: local. Auto-added 2026-12-17, unreviewed.
+- [vastsa/PI-Desktop](https://github.com/vastsa/PI-Desktop) - A local-first AI coding agent desktop with plugins and a Rust host core. _Maturity: 8618⭐, releases? | n/a_. Runtime: local. Auto-added 2026-12-17, unreviewed.
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - A multitasking open-source macOS terminal designed for AI coding agents. _Maturity: 29233⭐, releases? | n/a_. Runtime: local. Auto-added 2026-12-17, unreviewed.
 
 ---
 
