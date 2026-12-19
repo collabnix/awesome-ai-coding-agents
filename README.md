@@ -168,7 +168,11 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [ZeRwYXX/Claudette](https://github.com/ZeRwYXX/Claudette) - A local AI coding agent for Windows using your own GPU. _Maturity: 0⭐ | n/a. Runtime: local._ Auto-added 2026-12-19, unreviewed.
+- [zhuguang-ZFG/agentsplit](https://github.com/zhuguang-ZFG/agentsplit) - Desktop split-pane terminal for AI coding agents. _Maturity: 0⭐ | n/a. Runtime: local._ Auto-added 2026-12-19, unreviewed.
+- [alex-rivas-v/agentusage](https://github.com/alex-rivas-v/agentusage) - Rust CLI for monitoring token usage in AI coding agents. _Maturity: 0⭐ | n/a. Runtime: local._ Auto-added 2026-12-19, unreviewed.
+- [kanfu-panda/pdlc-skills](https://github.com/kanfu-panda/pdlc-skills) - Structured coding processes for AI agents using popular agents. _Maturity: 19⭐ | n/a. Runtime: local._ Auto-added 2026-12-19, unreviewed.
+- [akshatrawat095/AgentGuard](https://github.com/akshatrawat095/AgentGuard) - Security tool for AI coding agents. _Maturity: 1⭐ | n/a. Runtime: local._ Auto-added 2026-12-19, unreviewed.
 
 ---
 
