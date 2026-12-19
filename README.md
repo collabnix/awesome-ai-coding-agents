@@ -122,6 +122,8 @@ Infrastructure to run coding agents safely - isolated kernels, network policy an
 - [**Modal Sandboxes**](https://modal.com) - Serverless containers for executing untrusted agent code with a Python-first API. `$` `cloud`
 - [**Microsandbox**](https://github.com/microsandbox/microsandbox) - Self-hostable microVM sandboxes for running untrusted AI/user code locally. `OSS` `local`
 - [**Northflank**](https://northflank.com) - Secure, scalable sandboxes and runtime for deploying AI agents and the apps they build. `$` `cloud`
+- [**Keyroute**](https://github.com/icekinder/keyroute) - Python-based credential isolation for AI coding agents, using separate OS users, policy-controlled actions, human approval for sensitive operations, and audit logging. `OSS` `local`
+
 
 ## Self-Hosted & Open Models
 
