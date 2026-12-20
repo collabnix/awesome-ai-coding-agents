@@ -168,7 +168,14 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [Vato AI Agent](https://github.com/VatoAIAgent/Vato-AI-Agent) - An open-source AI coding agent and development environment. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-20, unreviewed._
+- [AI Engine](https://github.com/ericpowelldev/ai-engine) - An engine to turn your own rules and workflows into files for AI coding agents. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-20, unreviewed._
+- [Mirmo](https://github.com/MirmoRun/mirmo) - Local-first workspace for AI coding agents from ticket to pull request. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-20, unreviewed._
+- [Baliza](https://github.com/gerlanss/Baliza) - Local tooling to help AI coding agents navigate codebases and find test coverage gaps. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-20, unreviewed._
+- [AgentMemory](https://github.com/rohitg00/agentmemory) - Persistent memory for AI coding agents based on real-world benchmarks. _Maturity: 31024⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-20, unreviewed._
+- [Qwen Code](https://github.com/QwenLM/qwen-code) - Open-source AI coding agent for terminal, IDE, desktop, etc. _Maturity: 31495⭐, releases? | n/a. Runtime: cloud. Auto-added 2026-12-20, unreviewed._
+- [Pi](https://github.com/earendil-works/pi) - AI agent toolkit with LLM interface, and a coding agent CLI. _Maturity: 127852⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-20, unreviewed._
+- [AI Code Buddy](https://github.com/Marshall-Wagner/ai-code-buddy) - An AI coding agent for VS Code that works with any model. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-19, unreviewed._
 
 ---
 
