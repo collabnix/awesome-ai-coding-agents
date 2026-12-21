@@ -168,7 +168,13 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [pohorg43/outfold](https://github.com/pohorg43/outfold) - Deterministic tool-output compressor for AI coding agents. _Maturity: 3⭐, no releases. Runtime: local. Auto-added 2026-12-21, unreviewed._
+- [denorath-sys/ensemble](https://github.com/denorath-sys/ensemble) - Run AI coding agents as a team from a desktop app. _Maturity: 0⭐, no releases. Runtime: local. Auto-added 2026-12-21, unreviewed._
+- [fumet-dev/fumet](https://github.com/fumet-dev/fumet) - Local Rust code prep & tool MCP server for AI agents. _Maturity: 0⭐, no releases. Runtime: local. Auto-added 2026-12-21, unreviewed._
+- [gloutchov/LocalAIBenchmark](https://github.com/gloutchov/LocalAIBenchmark) - Offline benchmark for AI coding agents. _Maturity: 0⭐, no releases. Runtime: local. Auto-added 2026-12-21, unreviewed._
+- [nswindu/jnav](https://github.com/nswindu/jnav) - MCP server for Java AI coding agents. _Maturity: 1⭐, no releases. Runtime: local. Auto-added 2026-12-21, unreviewed._
+- [manaflow-ai/cmux](https://github.com/manaflow-ai/cmux) - macOS terminal with enhancements for AI agents. _Maturity: 29266⭐, no releases. Runtime: local. Auto-added 2026-12-21, unreviewed._
+- [inoio/agents-sandbox](https://github.com/inoio/agents-sandbox) - Sandbox for AI coding agents with secret injection. _Maturity: 101⭐, no releases. Runtime: sandboxed. Auto-added 2026-12-21, unreviewed._
 
 ---
 
