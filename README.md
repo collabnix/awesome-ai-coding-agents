@@ -168,7 +168,11 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [jjlmoya/ai-qa-inbox](https://github.com/jjlmoya/ai-qa-inbox) - A local human review inbox for AI coding agents. Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-21, unreviewed.
+- [morphe-consulting/agentic-flow](https://github.com/morphe-consulting/agentic-flow) - Agentic delivery process and installer for teams running AI coding agents. Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-21, unreviewed.
+- [shellhaki/pingtext](https://github.com/shellhaki/pingtext) - CLI that gives AI coding agents instructions to write pingtext.md and scan for secrets. Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-21, unreviewed.
+- [qwenlm/qwen-code](https://github.com/qwenlm/qwen-code) - Open-source AI coding agent for terminal, IDE, desktop, browser & chat. Maturity: 31,531⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-21, unreviewed.
+- [readme-ai/ai-code-review-agent](https://github.com/readme-ai/ai-code-review-agent) - AI-powered code review agent for pull requests. Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-21, unreviewed.
 
 ---
 
