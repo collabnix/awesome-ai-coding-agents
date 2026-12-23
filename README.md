@@ -111,6 +111,7 @@ Build your own coding agent, or embed one in your product.
 - [**GPT Engineer / gpt-engineer**](https://github.com/gpt-engineer-org/gpt-engineer) - Specify an app in natural language and have it generated; one of the original codegen agents. `OSS` `local`
 - [**MetaGPT**](https://github.com/FoundationAgents/MetaGPT) - Multi-agent framework that assigns software-company roles (PM, architect, engineer) to LLMs. `OSS`
 - [**Smol Developer**](https://github.com/smol-ai/developer) - A minimal "junior developer" agent you embed to scaffold whole codebases. `OSS`
+- [**Praxloop**](https://github.com/demondevx/praxloop) - Hosted Streamable HTTP MCP server (`https://praxloop.pro/mcp`) and MIT local CLI (`npx praxloop`) that orchestrates Claude Code, Codex, Cursor, VS Code, Antigravity, and Gemini CLI through structured specs, live runtime verification, bug-fix loops, and quota failover; code execution and credentials stay local. `free` `cloud` `local`
 
 ## Sandboxes & Runtime Harnesses
 
