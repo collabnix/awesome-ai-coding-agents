@@ -168,7 +168,11 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [mentat-hq/mentat](https://github.com/mentat-hq/mentat) - Fully local AI coding agent for VS Code: runs on your own GPU via Ollama, nothing leaves your machine. _Maturity: 0⭐, releases? | n/a_. Runtime: local. Auto-added 2026-12-19, unreviewed.
+- [captivus/chrome-agent](https://github.com/captivus/chrome-agent) - CLI that gives AI coding agents direct access to Chrome via the DevTools Protocol. Many agents and humans can share one browser, each with isolated event subscriptions. _Maturity: 319⭐, releases? | n/a_. Runtime: sandboxed. Auto-added 2026-12-21, unreviewed.
+- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) - Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK. _Maturity: 31,542⭐, releases? | n/a_. Runtime: cloud. Auto-added 2026-12-23, unreviewed.
+- [rohitg00/agentmemory](https://github.com/rohitg00/agentmemory) - #1 Persistent Memory for AI coding agents based on real-world benchmarks. _Maturity: 31,064⭐, releases? | n/a_. Runtime: local. Auto-added 2026-12-23, unreviewed.
+- [cynkai/agent-soc](https://github.com/cynkai/agent-soc) - Local-first security audit for AI coding agent sessions (Claude Code transcripts, masked evidence, skill + MCP). _Maturity: 0⭐, releases? | n/a_. Runtime: local. Auto-added 2026-12-22, unreviewed.
 
 ---
 
