@@ -168,7 +168,11 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [**svanzoest/vscode-ai-agent-lab**](https://github.com/svanzoest/vscode-ai-agent-lab) - A VSCode expansion lab for AI agents. _Maturity: 3⭐, releases?. Runtime: local. Auto-added 2023-12-25, unreviewed._
+- [**geidsvig/vscode-ai-agents**](https://github.com/geidsvig/vscode-ai-agents) - VSCode support for multiple AI agents, session tracking, and recovery. _Maturity: 0⭐, releases?. Runtime: local. Auto-added 2023-12-25, unreviewed._
+- [**CAUCOLabs/vscode-ai-agents**](https://github.com/CAUCOLabs/vscode-ai-agents) - Opinionated AI agents for developers using ChatGPT in VS Code. _Maturity: 2⭐, releases?. Runtime: local. Auto-added 2023-12-25, unreviewed._
+- [**HaddajiDev/Savage-AI-Agent**](https://github.com/HaddajiDev/Savage-AI-Agent) - A vscode AI agent extension. _Maturity: 1⭐, releases?. Runtime: local. Auto-added 2023-12-25, unreviewed._
+- [**oskarprzybylski23/vscode-ai-agent**](https://github.com/oskarprzybylski23/vscode-ai-agent) - VSCode chatbot extension. _Maturity: 0⭐, releases?. Runtime: local. Auto-added 2023-12-25, unreviewed._
 
 ---
 
