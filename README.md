@@ -123,6 +123,8 @@ Infrastructure to run coding agents safely - isolated kernels, network policy an
 - [**Microsandbox**](https://github.com/microsandbox/microsandbox) - Self-hostable microVM sandboxes for running untrusted AI/user code locally. `OSS` `local`
 - [**Northflank**](https://northflank.com) - Secure, scalable sandboxes and runtime for deploying AI agents and the apps they build. `$` `cloud`
 
+- [**vars**](https://github.com/helpvarsai-alt/vars) - Local guard for AI coding agents: snapshots project files before an agent edits them, caps agent spend, undoes changes, and scrubs secrets. One static Rust binary (~1.6 MB) with zero runtime dependencies; restores 20,000 files (81.9 MB) in 8.81 s. `OSS` `local`
+
 ## Self-Hosted & Open Models
 
 Agents and completion servers you can run entirely on your own hardware.
