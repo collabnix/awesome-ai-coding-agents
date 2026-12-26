@@ -168,7 +168,17 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+### 2026-12-26
+
+- [ImReallyDoc/holdshort](https://github.com/ImReallyDoc/holdshort) - A security tool for AI coding agents and MCP servers. Protects routine work, intercepts risky actions, and blocks dangerous ones. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-26, unreviewed._
+- [nishanth9218-beep/chronobox](https://github.com/nishanth9218-beep/chronobox) - An OS sandbox and rollback tool for AI coding agents with instant Git shadowing. _Maturity: 0⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-26, unreviewed._
+- [yldm-ai/kaji](https://github.com/yldm-ai/kaji) - A multi-platform workspace for AI coding agents built with Go and NSGo. _Maturity: 5⭐, releases? | n/a. Runtime: local, remote. Auto-added 2026-12-25, unreviewed._
+- [WrongStack/WrongStack](https://github.com/WrongStack/WrongStack) - An AI coding agent that edits files and runs commands across environments while retaining user permissions. _Maturity: 471⭐, releases? | n/a. Runtime: local, TUI, browser. Auto-added 2026-12-26, unreviewed._
+- [Edoldin/ForgeTrain](https://github.com/Edoldin/ForgeTrain) - Open-source system for orchestrating AI coding agents, validating changes, and integrating work in batch pipelines. _Maturity: 0⭐, releases? | n/a. Runtime: local, cloud. Auto-added 2026-12-26, unreviewed._
+- [ibra-Tuna/Slate](https://github.com/ibra-Tuna/Slate) - A local AI coding agent that runs on Ollama models, ensures task safety through confirmation before executions. _Maturity: 2⭐, releases? | n/a. Runtime: local. Auto-added 2026-12-26, unreviewed._
+- [golyze/golyze](https://github.com/golyze/golyze) - A Go linter for AI coding agents that integrates violations and verifies against Go's tooling. _Maturity: 5⭐, releases? | n/a. Runtime: local, CLI. Auto-added 2026-12-26, unreviewed._
+- [ahmetenesdur/whodo](https://github.com/ahmetenesdur/whodo) - An observability tool that tracks AI coding agents' activities and prioritizes user intervention. _Maturity: 0⭐, releases? | n/a. Runtime: local, dashboard. Auto-added 2026-12-26, unreviewed._
+- [Let-s-Code-India/WebMaster](https://github.com/Let-s-Code-India/WebMaster) - A suite for AI coding agents to manage and build web projects through a structured skill set. _Maturity: 1⭐, releases? | n/a. Runtime: cloud, CLI. Auto-added 2026-12-26, unreviewed._
 
 ---
 
