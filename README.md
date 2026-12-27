@@ -168,7 +168,16 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [vscode-aitoolbelt](https://github.com/HardCodeVibes/vscode-aitoolbelt) - Visual Studio Code extension providing tools and enhancements working with AI coding agents. _Maturity: 1⭐, releases: no. Runtime: local._ Auto-added 2026-12-28, unreviewed.
+- [sizecheck](https://github.com/alexey-potory/sizecheck) - A Rust CLI and MCP server for developers and AI coding agents. _Maturity: 0⭐, releases: no. Runtime: local._ Auto-added 2026-12-28, unreviewed.
+- [kaji](https://github.com/yldm-ai/kaji) - Cross-platform native workspace for AI coding agents. _Maturity: 6⭐, releases: no. Runtime: local._ Auto-added 2026-12-28, unreviewed.
+- [gatojs](https://github.com/webamigos/gatojs) - Next.js starter kit for developing AI coding agents. _Maturity: 1⭐, releases: no. Runtime: local._ Auto-added 2026-12-28, unreviewed.
+- [kelos](https://github.com/kelos-dev/kelos) - Kubernetes-native framework for AI coding agents. _Maturity: 378⭐, releases: yes. Runtime: cloud._ Auto-added 2026-12-28, unreviewed.
+- [PI-Desktop](https://github.com/vastsa/PI-Desktop) - Local-first AI coding agent desktop. _Maturity: 8769⭐, releases: yes. Runtime: local._ Auto-added 2026-12-28, unreviewed.
+- [agentxcode](https://github.com/SohailKhan0525/agentxcode) - Autonomous open-source AI coding agent for the terminal. _Maturity: 1⭐, releases: no. Runtime: local._ Auto-added 2026-12-28, unreviewed.
+- [little-monkey](https://github.com/sarollahi/little-monkey) - Local-first AI coding agents with sandboxed tools. _Maturity: 0⭐, releases: no. Runtime: local._ Auto-added 2026-12-28, unreviewed.
+- [woopla-studio](https://github.com/krharshvardhan/woopla-studio) - Zero-cost, local-first, model-agnostic AI coding agent CLI. _Maturity: 0⭐, releases: no. Runtime: local._ Auto-added 2026-12-28, unreviewed.
+- [r3bl-open-core](https://github.com/r3bl-org/r3bl-open-core) - Fully async Rust TUI engine for AI coding agents. _Maturity: 491⭐, releases: yes. Runtime: local._ Auto-added 2026-12-28, unreviewed.
 
 ---
 
