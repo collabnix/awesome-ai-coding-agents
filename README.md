@@ -168,7 +168,14 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [vihaan-llc/discern](https://github.com/vihaan-llc/discern) - Local code intelligence for AI coding agents. Explore large, multi-language codebases over MCP. _Maturity: 0⭐, no releases. Runtime: local. Auto-added 2026-12-28, unreviewed._
+- [ozgurulukir/rubik-web](https://github.com/ozgurulukir/rubik-web) - Zero-build, pure-Ruby Web UI for the Rubik AI coding agent runtime. _Maturity: 0⭐, no releases. Runtime: local. Auto-added 2026-12-28, unreviewed._
+- [chronostrophe/ctxbuf](https://github.com/chronostrophe/ctxbuf) - Local indexed context buffer for AI coding agents. _Maturity: 0⭐, no releases. Runtime: local. Auto-added 2026-12-28, unreviewed._
+- [rnair86/vethal](https://github.com/rnair86/vethal) - A small Rust program to assist AI coding agents in code retrieval. _Maturity: 0⭐, no releases. Runtime: local. Auto-added 2026-12-28, unreviewed._
+- [x2x3studio/agent-config](https://github.com/x2x3studio/agent-config) - Centralized AI coding agent configuration and Cloudflare Worker. _Maturity: 0⭐, no releases. Runtime: cloud. Auto-added 2026-12-28, unreviewed._
+- [SHAIK-RAIYAN/Rylow](https://github.com/SHAIK-RAIYAN/Rylow) - An open-source AI coding agent for terminals. _Maturity: 0⭐, no releases. Runtime: local. Auto-added 2026-12-28, unreviewed._
+- [evanmroche/agent-sign](https://github.com/evanmroche/agent-sign) - SSH login and git signature approval for AI coding agents using an iPhone. _Maturity: 0⭐, no releases. Runtime: local. Auto-added 2026-12-28, unreviewed._
+- [DamienDrash/ferris-idea](https://github.com/DamienDrash/ferris-idea) - An open-source IDE with integrated MCP server for AI coding agents. _Maturity: 132⭐, no releases. Runtime: local. Auto-added 2026-12-28, unreviewed._
 
 ---
 
