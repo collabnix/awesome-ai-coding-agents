@@ -82,6 +82,7 @@ Fire-and-forget engineers that pick up a task (often a GitHub issue) and work as
 - [**Lovable**](https://lovable.dev) - Prompt-to-app builder that generates and deploys full-stack web apps from natural language. `freemium` `cloud`
 - [**Bolt.new**](https://bolt.new) - StackBlitz's in-browser full-stack agent that builds, runs and deploys apps in a WebContainer. `freemium` `cloud`
 - [**v0**](https://v0.dev) - Vercel's generative UI and app agent; prompt to React/Next.js components and deployable apps. `freemium` `cloud`
+- [**Kyboro**](https://www.kyboro.com) - Autonomous AI coding agent combining dual-process System 1/System 2 reasoning, runtime metacognition (loop detection and strategy switching), Socratic pre-action filtering, and real terminal/browser/GUI execution with GroundTruth verification across Desktop, Chrome Extension, Web, and API. `freemium` `local` `cloud`
 - [**Sweep**](https://github.com/sweepai/sweep) - Turns GitHub issues into PRs; started as an OSS bot, now also a JetBrains assistant. `cloud`
 - [**Devlo / Codegen**](https://codegen.com) - Cloud SWE agents that act on issues, Slack and Linear and return reviewed PRs. `$` `cloud`
 - [**Tembo (formerly Solver)**](https://www.tembo.io) - Autonomous agent that investigates and fixes issues across a codebase. `$` `cloud`
