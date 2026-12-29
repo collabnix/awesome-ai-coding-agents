@@ -168,7 +168,11 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
-_None yet - the curator will populate this on its first scheduled run._
+- [RelayCode](https://github.com/sved07/RelayCode) - An open-source terminal AI coding agent with free-tier inference, automatic model failover, multi-agent orchestration, persistent project memory, reusable skills, and autonomous debugging. _Maturity: 0⭐, releases n/a. Runtime: local._ Auto-added 2026-12-29, unreviewed.
+- [CoreCoder](https://github.com/he-yufeng/CoreCoder) - Minimal AI coding agent (~1,000 lines of Python) inspired by Claude Code. Works with any LLM. Think NanoGPT for coding agents. _Maturity: 2014⭐, releases n/a. Runtime: local._ Auto-added 2026-12-29, unreviewed.
+- [Poracode](https://github.com/Porabuild/Poracode) - One window for all your AI coding agents. Run Claude, Codex, OpenCode, Gemini, Antigravity, Cursor, and Copilot side-by-side. Terminal and chat, any layout. _Maturity: 129⭐, releases n/a. Runtime: local._ Auto-added 2026-12-29, unreviewed.
+- [PI-Desktop](https://github.com/vastsa/PI-Desktop) - Local-first AI coding agent desktop: Electron + Rust host core + pi Agent Harness + user-installable plugins. _Maturity: 8805⭐, releases n/a. Runtime: local._ Auto-added 2026-12-29, unreviewed.
+- [Sandboxes & Runtime Harnesses](#sandboxes--runtime-harnesses)
 
 ---
 
