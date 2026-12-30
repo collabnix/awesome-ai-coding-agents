@@ -165,6 +165,16 @@ docker agent run --yolo ./workflow/auto-curator-agent/curator.yaml \
 ---
 
 ## Recently discovered (auto-added, unreviewed)
+- [wirta/SIEcode](https://github.com/wirta/SIEcode) - The semantic intelligence engine for AI coding agents. _Maturity: 1⭐, n/a. Runtime: local. Auto-added 2026-12-30, unreviewed._
+- [MuhammadSadiyev/sloptrap](https://github.com/MuhammadSadiyev/sloptrap) - Stop AI coding agents from hiding errors or adding @ts-ignore. _Maturity: 0⭐, n/a. Runtime: local. Auto-added 2026-12-30, unreviewed._
+- [Radek44/parley](https://github.com/Radek44/parley) - Local-first coordination CLI, stdio MCP server, and TUI for independent AI coding agents. _Maturity: 3⭐, n/a. Runtime: local. Auto-added 2026-12-30, unreviewed._
+- [abdulwasaylodhi/lowram-agents](https://github.com/abdulwasaylodhi/lowram-agents) - Run AI coding agents and jobs on a small laptop: a RAM-aware job queue, an overnight Claude Code runner, and a review-gate hook. _Maturity: 0⭐, n/a. Runtime: local. Auto-added 2026-12-30, unreviewed._
+- [open-gsd/gsd-core](https://github.com/open-gsd/gsd-core) - Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes. _Maturity: 12735⭐, n/a. Runtime: local. Auto-added 2026-12-30, unreviewed._
+- [sykregie/Skilz](https://github.com/sykregie/Skilz) - Offline-first CLI package manager & curated hub for AI coding agent skills. _Maturity: 1⭐, n/a. Runtime: local. Auto-added 2026-12-30, unreviewed._
+- [Suganth-S-39/game-development-agent](https://github.com/Suganth-S-39/game-development-agent) - Game Development Agent Skill for Codex, Claude Code, and AI coding agents. _Maturity: 0⭐, n/a. Runtime: local. Auto-added 2026-12-30, unreviewed._
+- [EasinAra/Multi-Model-AI-Agent.](https://github.com/EasinAra/Multi-Model-AI-Agent.) - Multi-model AI coding agent powered by Ollama, featuring code generation, review, testing, repair, and a 20-task benchmark. _Maturity: 0⭐, n/a. Runtime: local. Auto-added 2026-12-30, unreviewed._
+- [MorsCerta-crypto/codeskill](https://github.com/MorsCerta-crypto/codeskill) - Cross-repo code analysis, type checking, API diffing, git evolution, and workspace impact for AI coding agents. _Maturity: 0⭐, n/a. Runtime: local. Auto-added 2026-12-30, unreviewed._
+- [Gentleman-Programming/gentle-ai](https://github.com/Gentleman-Programming/gentle-ai) - Configures the AI coding agents you already use: Claude Code, Cursor, OpenCode, Codex, Pi, and more. Open source, no agent lock-in. _Maturity: 10163⭐, n/a. Runtime: local. Auto-added 2026-12-30, unreviewed._
 
 > Entries below are added automatically by the Docker curator agent and have **not** been human-reviewed. Promote the good ones into the curated sections above via a PR.
 
